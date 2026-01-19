@@ -1,4 +1,5 @@
 import { cn } from "@/lib/utils";
+import { TrendingDown, TrendingUp } from "lucide-react";
 
 interface TransactionTypeToggleProps {
   activeType: "expenses" | "income";
@@ -7,27 +8,29 @@ interface TransactionTypeToggleProps {
 
 const TransactionTypeToggle = ({ activeType, onTypeChange }: TransactionTypeToggleProps) => {
   return (
-    <div className="flex rounded-full bg-muted p-1">
+    <div className="flex rounded-full bg-muted p-1.5">
       <button
         onClick={() => onTypeChange("expenses")}
         className={cn(
-          "flex-1 rounded-full px-6 py-2.5 text-sm font-medium transition-all",
+          "flex flex-1 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all",
           activeType === "expenses"
-            ? "bg-primary text-primary-foreground shadow-sm"
+            ? "bg-red-500 text-white shadow-lg"
             : "text-muted-foreground hover:text-foreground"
         )}
       >
-        Expenses
+        <TrendingDown className="h-4 w-4" />
+        Expense
       </button>
       <button
         onClick={() => onTypeChange("income")}
         className={cn(
-          "flex-1 rounded-full px-6 py-2.5 text-sm font-medium transition-all",
+          "flex flex-1 items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition-all",
           activeType === "income"
-            ? "bg-primary text-primary-foreground shadow-sm"
+            ? "bg-green-500 text-white shadow-lg"
             : "text-muted-foreground hover:text-foreground"
         )}
       >
+        <TrendingUp className="h-4 w-4" />
         Income
       </button>
     </div>

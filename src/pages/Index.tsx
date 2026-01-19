@@ -6,10 +6,10 @@ const Index = () => {
   const navigate = useNavigate();
 
   const transactions = [
-    { id: 1, title: "Groceries", amount: -45.50, date: "Today", icon: "🛒" },
-    { id: 2, title: "Salary", amount: 3500, date: "Yesterday", icon: "💰" },
-    { id: 3, title: "Coffee", amount: -5.20, date: "Yesterday", icon: "☕" },
-    { id: 4, title: "Travel", amount: -185.50, date: "Jan 15", icon: "✈️" },
+    { id: 1, title: "Groceries", amount: -2500, date: "Today", icon: "🛒" },
+    { id: 2, title: "Salary", amount: 85000, date: "Yesterday", icon: "💰" },
+    { id: 3, title: "Coffee", amount: -150, date: "Yesterday", icon: "☕" },
+    { id: 4, title: "Travel", amount: -4500, date: "Jan 15", icon: "✈️" },
   ];
 
   return (
@@ -18,7 +18,7 @@ const Index = () => {
         {/* Balance Card */}
         <div className="rounded-2xl bg-gradient-to-r from-primary to-purple-400 p-6 text-white shadow-lg">
           <p className="text-sm text-white/80">Total Balance</p>
-          <h1 className="mt-2 text-4xl font-bold">$12,680.50</h1>
+          <h1 className="mt-2 text-4xl font-bold">₹1,26,850</h1>
           
           <div className="mt-6 flex gap-6">
             <div className="flex items-center gap-2">
@@ -27,7 +27,7 @@ const Index = () => {
               </div>
               <div>
                 <p className="text-xs text-white/70">Income</p>
-                <p className="text-sm font-semibold">$5,200</p>
+                <p className="text-sm font-semibold">₹85,000</p>
               </div>
             </div>
             <div className="flex items-center gap-2">
@@ -36,7 +36,7 @@ const Index = () => {
               </div>
               <div>
                 <p className="text-xs text-white/70">Expenses</p>
-                <p className="text-sm font-semibold">$2,450</p>
+                <p className="text-sm font-semibold">₹24,500</p>
               </div>
             </div>
           </div>
@@ -83,7 +83,7 @@ const Index = () => {
                   }`}
                 >
                   {transaction.amount > 0 ? "+" : ""}
-                  ${Math.abs(transaction.amount).toFixed(2)}
+                  ₹{Math.abs(transaction.amount).toLocaleString('en-IN')}
                 </p>
               </div>
             ))}

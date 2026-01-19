@@ -7,6 +7,8 @@ import Index from "./pages/Index";
 import AddExpense from "./pages/AddExpense";
 import Account from "./pages/Account";
 import EditProfile from "./pages/EditProfile";
+import Transactions from "./pages/Transactions";
+import Analytics from "./pages/Analytics";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -22,6 +24,8 @@ const App = () => (
           <Route path="/add-expense" element={<AddExpense />} />
           <Route path="/account" element={<Account />} />
           <Route path="/edit-profile" element={<EditProfile />} />
+          <Route path="/transactions" element={<Transactions />} />
+          <Route path="/analytics" element={<Analytics />} />
           {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
           <Route path="*" element={<NotFound />} />
         </Routes>

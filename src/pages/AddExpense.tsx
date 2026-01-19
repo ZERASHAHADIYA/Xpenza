@@ -10,7 +10,7 @@ import PrimaryButton from "@/components/ui/primary-button";
 
 const AddExpense = () => {
   const [transactionType, setTransactionType] = useState<"expenses" | "income">("expenses");
-  const [amount, setAmount] = useState("185.5");
+  const [amount, setAmount] = useState("1850");
   const [selectedTag, setSelectedTag] = useState<string | null>("travel");
   const [selectedCategory, setSelectedCategory] = useState<string | null>("shopping");
 
